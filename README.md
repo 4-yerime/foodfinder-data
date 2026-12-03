@@ -5,7 +5,7 @@ It shows today's menus of canteens and restaurants near you in Covilhã.
 
 Made by Muhammed Ant Keskin, 59153. Profile: IWMC.
 
-Figma: https://www.figma.com/design/xBgRzXc0lt7IqbBl4dJHnE/Untitled?node-id=0-1
+Figma: https://www.figma.com/design/xBgRzXc0lt7IqbBl4dJHnE/food-finder-covilha?node-id=0-1
 
 ## Features
 
