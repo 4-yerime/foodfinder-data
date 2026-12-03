@@ -1,0 +1,113 @@
+[
+  {
+    "id": "cantina-santo-antonio",
+    "name": "Cantina de Santo António",
+    "category": "University canteen",
+    "address": "Rua Marquês d'Ávila e Bolama, Covilhã",
+    "openingHours": "12:00–14:30 · 19:00–21:00",
+    "phone": "+351 275 000 001",
+    "image": "assets/images/cantina.jpg",
+    "latitude": 40.2779,
+    "longitude": -7.5090,
+    "rating": 4.1,
+    "reviewCount": 212,
+    "menu": [
+      { "name": "Frango assado com arroz", "type": "lunch", "vegan": false, "price": 2.95 },
+      { "name": "Grão-de-bico com espinafres", "type": "lunch", "vegan": true, "price": 2.95 },
+      { "name": "Arroz doce", "type": "lunch", "vegan": false, "price": 0.90 },
+      { "name": "Sopa de legumes", "type": "dinner", "vegan": true, "price": 0.80 },
+      { "name": "Pescada grelhada com batata", "type": "dinner", "vegan": false, "price": 2.95 }
+    ]
+  },
+  {
+    "id": "sabores-do-mar",
+    "name": "Sabores do Mar",
+    "category": "Seafood",
+    "address": "Rua Comendador Campos Melo, Covilhã",
+    "openingHours": "19:00–23:00",
+    "phone": "+351 275 000 002",
+    "image": "assets/images/mar.jpg",
+    "latitude": 40.2812,
+    "longitude": -7.5046,
+    "rating": 4.6,
+    "reviewCount": 87,
+    "menu": [
+      { "name": "Arroz de marisco", "type": "dinner", "vegan": false, "price": 14.00 },
+      { "name": "Polvo à lagareiro", "type": "dinner", "vegan": false, "price": 15.50 },
+      { "name": "Legumes salteados", "type": "dinner", "vegan": true, "price": 6.00 }
+    ]
+  },
+  {
+    "id": "cantina-polo-2",
+    "name": "Cantina Pólo II",
+    "category": "University canteen",
+    "address": "Calçada Fonte do Lameiro, Covilhã",
+    "openingHours": "12:00–14:30",
+    "phone": "+351 275 000 003",
+    "image": "assets/images/cantina2.jpg",
+    "latitude": 40.2771,
+    "longitude": -7.5137,
+    "rating": 3.8,
+    "reviewCount": 145,
+    "menu": [
+      { "name": "Feijoada à transmontana", "type": "lunch", "vegan": false, "price": 2.95 },
+      { "name": "Hambúrguer de lentilhas", "type": "lunch", "vegan": true, "price": 2.95 },
+      { "name": "Salada de fruta", "type": "lunch", "vegan": true, "price": 0.90 }
+    ]
+  },
+  {
+    "id": "tasca-serra",
+    "name": "Tasca da Serra",
+    "category": "Portuguese",
+    "address": "Praça do Município, Covilhã",
+    "openingHours": "12:00–15:00 · 19:00–22:30",
+    "phone": "+351 275 000 004",
+    "image": "assets/images/tasca.jpg",
+    "latitude": 40.2803,
+    "longitude": -7.5031,
+    "rating": 4.4,
+    "reviewCount": 163,
+    "menu": [
+      { "name": "Bacalhau à Brás", "type": "lunch", "vegan": false, "price": 9.50 },
+      { "name": "Caldo verde", "type": "lunch", "vegan": false, "price": 2.50 },
+      { "name": "Cabrito assado", "type": "dinner", "vegan": false, "price": 13.00 },
+      { "name": "Queijo da Serra com pão", "type": "dinner", "vegan": false, "price": 8.00 }
+    ]
+  },
+  {
+    "id": "horta-verde",
+    "name": "Horta Verde",
+    "category": "Vegan café",
+    "address": "Rua Direita, Covilhã",
+    "openingHours": "10:00–20:00",
+    "phone": "+351 275 000 005",
+    "image": "assets/images/horta.jpg",
+    "latitude": 40.2795,
+    "longitude": -7.5062,
+    "rating": 4.7,
+    "reviewCount": 59,
+    "menu": [
+      { "name": "Tigela de quinoa e legumes", "type": "lunch", "vegan": true, "price": 8.50 },
+      { "name": "Wrap de tofu e pimentos", "type": "lunch", "vegan": true, "price": 6.50 },
+      { "name": "Sopa de abóbora", "type": "dinner", "vegan": true, "price": 3.50 }
+    ]
+  },
+  {
+    "id": "pastelaria-estrela",
+    "name": "Pastelaria Estrela",
+    "category": "Café & bakery",
+    "address": "Avenida Frei Heitor Pinto, Covilhã",
+    "openingHours": "07:30–19:30",
+    "phone": "+351 275 000 006",
+    "image": "assets/images/pastelaria.jpg",
+    "latitude": 40.2742,
+    "longitude": -7.5085,
+    "rating": 4.2,
+    "reviewCount": 120,
+    "menu": [
+      { "name": "Bifana no pão", "type": "lunch", "vegan": false, "price": 3.50 },
+      { "name": "Tosta mista", "type": "lunch", "vegan": false, "price": 2.80 },
+      { "name": "Pastel de nata", "type": "lunch", "vegan": false, "price": 1.20 }
+    ]
+  }
+]
